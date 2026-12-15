@@ -25,6 +25,11 @@
       width: 100%;
       max-width: 400px;
       text-align: center;
+      
+      #head:hover{
+        color: #0056b3;
+        text-decoration: underline;
+      }
     }
     .container h1 {
       font-size: 24px;
@@ -41,7 +46,7 @@
       color: #555;
     }
     .form-group input {
-      width: 100%;
+      width: 350px;
       padding: 10px;
       border: 1px solid #ccc;
       border-radius: 5px;
@@ -58,6 +63,7 @@
     }
     .btn:hover {
       background-color: #0056b3;
+      transform: scale(1.2);
     }
     .result {
       margin-top: 20px;
@@ -69,7 +75,7 @@
 
 <body>
   <div class="container">
-    <h1>Air Quality Prediction</h1>
+    <h1 id="head">Air Quality Prediction</h1>
     <form id="aqiForm">
       <div class="form-group">
         <label for="pm10">PM10 (µg/m³):</label>
